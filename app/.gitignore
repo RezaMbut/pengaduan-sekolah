@@ -1,0 +1,15 @@
+/node_modules
+/vendor
+/storage
+!/storage/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+.env
+.env.backup
+*.log
+npm-debug.log
+yarn-error.log
+/public/hot
+/public/storage
+/public/js
+/public/css
